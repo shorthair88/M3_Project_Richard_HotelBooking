@@ -1,0 +1,19 @@
+{
+  "baseline": {
+    "accuracy": 0.7812144780137601,
+    "precision": 0.7918710581639804,
+    "recall": 0.550682261208577,
+    "f1": 0.64961195745904,
+    "roc_auc": 0.8632799786293189,
+    "report": "              precision    recall  f1-score   support\n\n           0       0.78      0.92      0.84     10559\n           1       0.79      0.55      0.65      6156\n\n    accuracy                           0.78     16715\n   macro avg       0.78      0.73      0.75     16715\nweighted avg       0.78      0.78      0.77     16715\n"
+  },
+  "random_forest": {
+    "accuracy": 0.7943763087047562,
+    "precision": 0.6943531093638313,
+    "recall": 0.7889863547758285,
+    "f1": 0.7386510531518515,
+    "roc_auc": 0.8907817307507104,
+    "report": "              precision    recall  f1-score   support\n\n           0       0.87      0.80      0.83     10559\n           1       0.69      0.79      0.74      6156\n\n    accuracy                           0.79     16715\n   macro avg       0.78      0.79      0.78     16715\nweighted avg       0.80      0.79      0.80     16715\n"
+  },
+  "best_model": "RandomForest"
+}
